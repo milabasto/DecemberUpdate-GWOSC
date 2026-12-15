@@ -1,5 +1,5 @@
-# Built on Windows NotePad, Uploaded to GitHub
-Gravitational Wave Time-Series Strain Visualization (using GWOSC Strain Data)
+# Built on Windows NotePad, Uploaded to GitHub, Created by a Student
+Gravitational Wave Time-Series Strain Visualization
 
 
 Overview
@@ -20,10 +20,7 @@ LIGO samples data at either 4,096 Hz or 16,384 Hz (2^12 or 2^14 measurements eve
 
 GWOSC uses both HDF5 (Hierarchical Data Format) and GWF (Gravitational Wave Frame). HDF format can be quite common for large datasets while GWF is used by real researchers working in this field. I used a file converter into CSV which is a better format in a Google Site but is worse for rendering large amounts of data. I tried messing around with excessive file splitting and downsampling before deciding on which file to upload to this Google Site CSV. 
 
-
-
-
-Technical Specs
+Technical Specs:
 Programming Languages: HTML5, CSS3, JavaScript
 
 Numerical Computing: Decimal.js
@@ -32,6 +29,4 @@ Visualization Library/Interactive Controls: Chart.js		Zoom: Hammer.js
 
 Data Format: CSV	with data extracted from Gravitational Wave Open Science Center (GWOSC)  							4096 Hz  
 
-Visualization Library/Interactive Controls: Chart.js		Zoom: Hammer.js
 
-Data Format: CSV	with data extracted from Gravitational Wave Open Science Center (GWOSC)  							4096 Hz  
