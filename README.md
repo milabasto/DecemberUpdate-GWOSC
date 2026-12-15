@@ -1,4 +1,4 @@
-# Built on Windows NotePad, Uploaded to GitHub, Created by a Student
+# Built on Windows NotePad, Uploaded to GitHub
 Gravitational Wave Time-Series Strain Visualization
 
 
