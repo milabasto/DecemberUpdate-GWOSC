@@ -1,5 +1,4 @@
 # Built on Windows NotePad, Uploaded to GitHub
-Gravitational Wave Time-Series Strain Visualization Version 2.0
 
 
 Overview:
