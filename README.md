@@ -1,4 +1,4 @@
-# Built on Windows NotePad, Uploaded to GitHub
+# Built on Windows, Uploaded to GitHub
 
 
 Overview:
