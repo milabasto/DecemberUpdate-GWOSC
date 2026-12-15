@@ -3,7 +3,7 @@ Gravitational Wave Time-Series Strain Visualization Version 2.0
 
 
 Overview:
-In this project, I attempted to visualize raw GWOSC strain data by wrestling file types and building my own visualizator in HTML5/CSS3/JavaScript. Strain data can be represented by a 1D array of numbers that represent the strain value h(t) at evenly spaced moments. This data combines strain from both arms by calculating the difference in changes of length and dividing by the resting length of the arm. Strain is equal to the fractional change in distance between two points caused by a gravitational wave. 
+In Version 2.0, I attempted to visualize raw GWOSC strain data by wrestling file types and building my own visualizator in HTML5/CSS3/JavaScript. Strain data can be represented by a 1D array of numbers that represent the strain value h(t) at evenly spaced moments. This data combines strain from both arms by calculating the difference in changes of length and dividing by the resting length of the arm. Strain is equal to the fractional change in distance between two points caused by a gravitational wave. 
 
 GWOSC (Gravitational Wave Open Science Center) is the official public repository that contains open data from LIGO, Virgo, and KAGRA events. The actual GWOSC catalog of data that I used in this project can be accessed here:
 https://gwosc.org/eventapi/html/GWTC/ 
