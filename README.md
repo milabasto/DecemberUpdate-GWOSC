@@ -74,11 +74,3 @@ LIGO Scientific Collaboration, Virgo Collaboration, and KAGRA Collaboration. "Gr
 
 
 "Scatter Chart." Chart.js, 23 Nov. 2026, www.chartjs.org/docs/latest/charts/scatter.html. Accessed Nov. 2026. 
-
-Numerical Computing: Decimal.js
-
-Visualization Library/Interactive Controls: Chart.js		Zoom: Hammer.js
-
-Data Format: CSV	with data extracted from Gravitational Wave Open Science Center (GWOSC)  							4096 Hz  
-
-
