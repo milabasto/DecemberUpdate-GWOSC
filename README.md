@@ -1,4 +1,4 @@
-# Built on Windows, Uploaded to GitHub
+# Uploaded to GitHub
 
 
 Overview:
