@@ -1,8 +1,4 @@
-
-
-
-Overview:
-In Version 2.0, I attempted to visualize raw GWOSC strain data by wrestling file types and building my own visualizator in HTML5/CSS3/JavaScript. Strain data can be represented by a 1D array of numbers that represent the strain value h(t) at evenly spaced moments. This data combines strain from both arms by calculating the difference in changes of length and dividing by the resting length of the arm. Strain is equal to the fractional change in distance between two points caused by a gravitational wave. 
+Overview: I built a project that takes in raw GWOSC strain data by wrestling file types and code in HTML5/CSS3/JavaScript. Strain data can be represented by a 1D array of numbers that represent the strain value h(t) at evenly spaced moments. This data combines strain from both arms by calculating the difference in changes of length and dividing by the resting length of the arm. Strain is equal to the fractional change in distance between two points caused by a gravitational wave. 
 
 <img width="797" height="522" alt="Screenshot 2026-12-01 152816" src="https://github.com/user-attachments/assets/18300b8f-3ddd-4122-9f12-10d7fb534396" />
 
