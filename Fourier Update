@@ -5,7 +5,6 @@ Sampling rate is equal to Total samples (N) / Time (seconds) = 131,073/32 = 4,09
 
 Sampling rate is for Nyquist frequency while recording duration (32 seconds) is for frequency resolution. Frequency resolution depends on how long you record, not how frequent you sample. 
 
-
 Nyquist frequency - 2,048 Hz since the highest frequency I can capture and reconstruct from discrete samples is fs/2 = 4,096 Hz / 2.
 This assumes I am using the full amount. Since I am downsampling to 70,000 points, the sampling rate drops to 2,048 Hz which cuts the Nyquist frequency. 
 
@@ -20,7 +19,6 @@ Fourier Transform
 FFT (Fast Fourier Transform)- An algorithm that calculates discrete fourier transform much faster. FFT is also a divide and conquer algorithm with O(n log n) efficiency.
 It splits a array of size n into two smaller arrays of size n/2, separating the even index coefficients, and odd indeed coefficients and recursively computes DFT on both even and odd subarray until reaching base cases of size 1. 
 Then it merges the two half sized DFT into a full size array in O(n). 
-
 
 DFT
 
