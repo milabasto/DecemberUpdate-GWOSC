@@ -1,10 +1,23 @@
 Updates - I am currently working on processing data. Here are some important concepts to note from my project:
 
-Fourier
+Sampling Rate - I used a sampling rate of 4,096 Hz. A standard 32 second strain file contains 32 times 4,096 = 131,072 data points. 
+Sampling rate is equal to Total samples (N) / Time (seconds) = 131,073/32 = 4,096 Hz
+
+Nyquist frequency - 2,048 Hz since the highest frequency I can capture and reconstruct from discrete samples is fs/2 = 4,096 Hz / 2.
+This assumes I am using the full amount. Since I am downsampling to 70,000 points, the sampling rate drops to 2,048 Hz which cuts the Nyquist frequency. 
+
+Aliasing - If a signal contains frequencies higher than 2,048 Hz, it cannot measure fast enough which leads to aliasing.
+Essentially higher frequencies can be disguised as lower frequencies. GWOSC already applies a anti aliasing filter around 1,700-2,000 Hz. 
+
+GW Range - Most binary black hole merges chirp between 35 Hz to 350 Hz. Since 350 Hz is less than 2,048 Hz, the 4,096 Hz dataset still captures the full merger. 
+However, since my program has a max element display of 70,000, it would skip about every second data point. The new Nyquist frequency would be 1,024 Hz. 
+
+Fourier Transform
+
 FFT
+
 DFT
-Nyquist frequency
-Aliasing
+
 Power Spectral Density
+
 Frequency Resolution
-Sampling Rate
