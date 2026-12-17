@@ -1,4 +1,4 @@
-Updates - I am currently working on processing data. Here are some important concepts to note from my project:
+Updates - I am currently working on processing data with FFT. I wanted to clarify some technical features:
 
 Sampling Rate - I used a sampling rate of 4,096 Hz. A standard 32 second strain file contains 32 times 4,096 = 131,072 data points. 
 Sampling rate is equal to Total samples (N) / Time (seconds) = 131,073/32 = 4,096 Hz
