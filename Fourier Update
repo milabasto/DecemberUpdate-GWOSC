@@ -5,8 +5,7 @@ Sampling rate is equal to Total samples (N) / Time (seconds) = 131,073/32 = 4,09
 
 Sampling rate is for Nyquist frequency while recording duration (32 seconds) is for frequency resolution. Frequency resolution depends on how long you record, not how frequent you sample. 
 
-Nyquist frequency - 2,048 Hz since the highest frequency I can capture and reconstruct from discrete samples is fs/2 = 4,096 Hz / 2.
-This assumes I am using the full amount. Since I am downsampling to 70,000 points, the sampling rate drops to 2,048 Hz which cuts the Nyquist frequency. 
+Nyquist frequency - With a sampling rate of 4,096Hz, the Nyquist frequency should be half which is 2,048 Hz. This would be the highest frqeuency that can be reconstructed. To keep the visualization working, a downsampled dataset would lower the Nyquist frqeuency. 
 
 Aliasing - If a signal contains frequencies higher than 2,048 Hz, it cannot measure fast enough which leads to aliasing.
 Essentially higher frequencies can be disguised as lower frequencies. GWOSC already applies a anti aliasing filter around 1,700-2,000 Hz. 
@@ -24,4 +23,5 @@ DFT
 
 PSD (Power Spectral Density)-  If you wanted to see the signal’s power distributed across different frequencies, PSD tells us how much signal power is present per unit of frequency. 
 
+Overall graph - The graph is showing the alternating stretch and squeeze over time. The x-axis is the sample index. LIGO measures the laser thousands of times per second so each index is a snapshot in time. The y-axis is the signal amplitude which is the differential strain. A positive peak means that the first arm is at maximum stretch while the second arm is at maximum squeeze. A value of zero means there is no stretch. A negative peak is when the first arm is at maximum squeeze. 
 
